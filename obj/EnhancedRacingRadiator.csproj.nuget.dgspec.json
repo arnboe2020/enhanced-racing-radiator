@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\arnbo\\Documents\\GitHub\\enhanced-racing-radiator\\EnhancedRacingRadiator.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\arnbo\\Documents\\GitHub\\enhanced-racing-radiator\\EnhancedRacingRadiator.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\arnbo\\Documents\\GitHub\\enhanced-racing-radiator\\EnhancedRacingRadiator.csproj",
+        "projectName": "EnhancedRacingRadiator",
+        "projectPath": "C:\\Users\\arnbo\\Documents\\GitHub\\enhanced-racing-radiator\\EnhancedRacingRadiator.csproj",
+        "packagesPath": "C:\\Users\\arnbo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\arnbo\\Documents\\GitHub\\enhanced-racing-radiator\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\arnbo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net35"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net35": {
+            "framework": "net35",
+            "targetAlias": "net35",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net35": {
+          "framework": "net35",
+          "targetAlias": "net35",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NETFramework.ReferenceAssemblies.net35": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

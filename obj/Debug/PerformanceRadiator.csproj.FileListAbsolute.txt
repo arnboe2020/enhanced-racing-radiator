@@ -1,0 +1,9 @@
+C:\Modding\VS code mods\PerformanceRadiator\bin\Debug\PerformanceRadiator.dll
+C:\Modding\VS code mods\PerformanceRadiator\bin\Debug\PerformanceRadiator.pdb
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.csproj.AssemblyReference.cache
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.AssemblyInfoInputs.cache
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.AssemblyInfo.cs
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.csproj.CoreCompileInputs.cache
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.dll
+C:\Modding\VS code mods\PerformanceRadiator\obj\Debug\PerformanceRadiator.pdb
