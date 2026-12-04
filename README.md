@@ -1,5 +1,7 @@
 # Enhanced Racing Radiator
 
+> **Disclaimer:** About 80% of this mod was written with Google AI Studio.
+
 An MSCLoader mod for **My Summer Car** that makes the aftermarket Racing Radiator actually handle sustained high-RPM abuse without boiling over or blowing coolant out of the cap.
 
 ## What it does
